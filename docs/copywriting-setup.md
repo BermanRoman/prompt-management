@@ -12,7 +12,7 @@
 
 ```sh
 git clone --no-checkout https://github.com/BermanRoman/promt-copywriting.git ../promt-copywriting
-git -C ../promt-copywriting checkout --detach bb091b6003f836106d09ed2bd5e91a8fb5d961dd
+git -C ../promt-copywriting checkout --detach 13f9cb1fa8adf0e11b6bc61ac0ab3e9c8b5061ee
 ```
 
 Команды выполняются из корня prompt-management; существующий рабочий клон ими не переключай.
